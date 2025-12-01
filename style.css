@@ -1,0 +1,23 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Playwrite+US+Trad+Guides&family=Science+Gothic:wght@100..900&family=Shojumaru&display=swap');
+
+
+h1{
+    color: rgb(60, 255, 0);
+    font-size: 100px;
+    text-align: center;
+    font-family: "Shojumaru", system-ui;
+    font-weight: 200;
+    font-size: 100px;
+}
+body{
+    background-color: black;
+}
+
+p{
+    width: 550px;
+    color: azure;
+    margin-left: 550px;
+    margin-top: 400px;
+    margin-bottom: 500px;
+}
